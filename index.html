@@ -1,0 +1,384 @@
+
+<!DOCTYPE html> <!-- This document is written in HTML5 -->
+<html lang="hr"> <!-- The <html> element is the root element and it defines the whole HTML document. -->
+
+
+
+    <head>
+        <meta charset="UTF-8"> <!--#Meta defines metadata about the document. It always go inside head. The charset attribute specifies the character encoding for the HTML document. The HTML5 specification encourages web developers to use the UTF-8 character set, which covers almost all of the characters and symbols in the world (such as č,ć...)! --> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- #Controls the viewport (the user's visible area of a web page). It's said that you should include this in all web pages. The width=device-width part sets the width of the page to follow the screen-width of the device. --> 
+        <title>Stiloviroditeljstva</title>
+        <link rel="stylesheet" href="style.css"> <!-- #The <link> tag defines the relationship between the current document and an external resource. So this links it to the external stylesheet. --> 
+    </head>
+
+
+
+
+    <body style="background-color:Snow;"> <!-- body is everything that's displayed on a website!! the html style is always represented using the following syntax: <tagname style="property:value;"> -->
+        <main> <!-- #the main content of a document. there must be no more than one main in the document. -->
+            <h1 style="text-align: center;">UPITNIK RODITELJSKOG STILA</h1>
+            <br>
+            <p><b>Molimo Vas da procijenite koliko često ste se kao dijete susreli s dolje navedenim primerima roditeljskog ponašanja i situacija. Pri tome brojevi znače sljedeće:</b></p> <!-- b je za bolded-->
+            <p> 1 - nikada</p>
+            <p> 6 - uvijek</p>
+            <br> <!-- ovo radi razmak-->
+            <hr> <!-- ovo dodaje crtu -->
+            <br>
+
+
+            <form id="upitnik"> <!-- #The form tag is used to create a FORM. ID is used to specify a unique id for an HTML element. --> 
+
+                <div class="pitanje"> <!-- #The div element is used to group sections of a web page together. this groups everything for first q. together - question and answer. --> 
+                    <p> 1. Roditelji su odgovarali na moje potrebe i osjećaje.</p>
+
+                    <input type="radio" id="p1_1" name="p1" value="1" required> <!-- #Radio buttons let a user select ONE of a limited number of choices. id identifies this specific button, name groups all answers from this q together. value tells the browser what answer should be recorded when someone selects a particular option. --> 
+                    <label for="p1_1">1</label>
+
+                    <input type="radio" id="p1_2" name="p1" value="2">
+                    <label for="p1_2">2</label>
+
+                    <input type="radio" id="p1_3" name="p1" value="3">
+                    <label for="p1_3">3</label>
+
+                    <input type="radio" id="p1_4" name="p1" value="4">
+                    <label for="p1_4">4</label>
+
+                    <input type="radio" id="p1_5" name="p1" value="5">
+                    <label for="p1_5">5</label>
+
+                    <input type="radio" id="p1_6" name="p1" value="6">
+                    <label for="p1_6">6</label>
+
+                </div>
+
+
+
+                <div class="pitanje"> 
+                    <p> 2. Uzimali su u obzir moje želje prije nego što su me tražili da nešto učinim.</p>
+
+                    <input type="radio" id="p2_1" name="p2" value="1" required> 
+                    <label for="p2_1">1</label>
+
+                    <input type="radio" id="p2_2" name="p2" value="2">
+                    <label for="p2_2">2</label>
+
+                    <input type="radio" id="p2_3" name="p2" value="3">
+                    <label for="p2_3">3</label>
+
+                    <input type="radio" id="p2_4" name="p2" value="4">
+                    <label for="p2_4">4</label>
+
+                    <input type="radio" id="p2_5" name="p2" value="5">
+                    <label for="p2_5">5</label>
+
+                    <input type="radio" id="p2_6" name="p2" value="6">
+                    <label for="p2_6">6</label>
+
+                </div>
+
+
+                <div class="pitanje"> 
+                    <p> 3. Objašnjavali su mi kako su se oni osjećali kada bih se ja loše ponašao/la.</p>
+
+                    <input type="radio" id="p3_1" name="p3" value="1" required> 
+                    <label for="p3_1">1</label>
+
+                    <input type="radio" id="p3_2" name="p3" value="2">
+                    <label for="p3_2">2</label>
+
+                    <input type="radio" id="p3_3" name="p3" value="3">
+                    <label for="p3_3">3</label>
+
+                    <input type="radio" id="p3_4" name="p3" value="4">
+                    <label for="p3_4">4</label>
+
+                    <input type="radio" id="p3_5" name="p3" value="5">
+                    <label for="p3_5">5</label>
+
+                    <input type="radio" id="p3_6" name="p3" value="6">
+                    <label for="p3_6">6</label>
+
+                </div>
+
+
+                <div class="pitanje"> 
+                    <p> 4. Ohrabrivali su me da govorim o svojim osjećajima i problemima.</p>
+
+                    <input type="radio" id="p4_1" name="p4" value="1" required> 
+                    <label for="p4_1">1</label>
+
+                    <input type="radio" id="p4_2" name="p4" value="2">
+                    <label for="p4_2">2</label>
+
+                    <input type="radio" id="p4_3" name="p4" value="3">
+                    <label for="p4_3">3</label>
+
+                    <input type="radio" id="p4_4" name="p4" value="4">
+                    <label for="p4_4">4</label>
+
+                    <input type="radio" id="p4_5" name="p4" value="5">
+                    <label for="p4_5">5</label>
+
+                    <input type="radio" id="p4_6" name="p4" value="6">
+                    <label for="p4_6">6</label>
+
+                </div>
+
+
+
+                <div class="pitanje"> 
+                    <p> 5. Ohrabrivali su me da ˝otvoreno izražavam svoje mišljenje˝, iako se ono ne slaže s njihovim.</p>
+
+                    <input type="radio" id="p5_1" name="p5" value="1" required> 
+                    <label for="p5_1">1</label>
+
+                    <input type="radio" id="p5_2" name="p5" value="2">
+                    <label for="p5_2">2</label>
+
+                    <input type="radio" id="p5_3" name="p5" value="3">
+                    <label for="p5_3">3</label>
+
+                    <input type="radio" id="p5_4" name="p5" value="4">
+                    <label for="p5_4">4</label>
+
+                    <input type="radio" id="p5_5" name="p5" value="5">
+                    <label for="p5_5">5</label>
+
+                    <input type="radio" id="p5_6" name="p5" value="6">
+                    <label for="p5_6">6</label>
+
+                </div>
+                
+
+                <div class="pitanje"> 
+                    <p> 6. Obrazlagali su mi razloge svojih očekivanja.</p>
+
+                    <input type="radio" id="p6_1" name="p6" value="1" required> 
+                    <label for="p6_1">1</label>
+
+                    <input type="radio" id="p6_2" name="p6" value="2">
+                    <label for="p6_2">2</label>
+
+                    <input type="radio" id="p6_3" name="p6" value="3">
+                    <label for="p6_3">3</label>
+
+                    <input type="radio" id="p6_4" name="p6" value="4">
+                    <label for="p6_4">4</label>
+
+                    <input type="radio" id="p6_5" name="p6" value="5">
+                    <label for="p6_5">5</label>
+
+                    <input type="radio" id="p6_6" name="p6" value="6">
+                    <label for="p6_6">6</label>
+
+                </div>
+
+                <div class="pitanje"> 
+                    <p> 7. Mojim je roditeljima bilo teško disciplinirati me.</p>
+
+                    <input type="radio" id="p7_1" name="p7" value="1" required> 
+                    <label for="p7_1">1</label>
+
+                    <input type="radio" id="p7_2" name="p7" value="2">
+                    <label for="p7_2">2</label>
+
+                    <input type="radio" id="p7_3" name="p7" value="3">
+                    <label for="p7_3">3</label>
+
+                    <input type="radio" id="p7_4" name="p7" value="4">
+                    <label for="p7_4">4</label>
+
+                    <input type="radio" id="p7_5" name="p7" value="5">
+                    <label for="p7_5">5</label>
+
+                    <input type="radio" id="p7_6" name="p7" value="6">
+                    <label for="p7_6">6</label>
+
+                </div>
+
+
+
+                <div class="pitanje"> 
+                    <p> 8. U potpunosti su mi vjerovali i kada bi učinio/la nešto loše.</p>
+
+                    <input type="radio" id="p8_1" name="p8" value="1" required> 
+                    <label for="p8_1">1</label>
+
+                    <input type="radio" id="p8_2" name="p8" value="2">
+                    <label for="p8_2">2</label>
+
+                    <input type="radio" id="p8_3" name="p8" value="3">
+                    <label for="p8_3">3</label>
+
+                    <input type="radio" id="p8_4" name="p8" value="4">
+                    <label for="p8_4">4</label>
+
+                    <input type="radio" id="p8_5" name="p8" value="5">
+                    <label for="p8_5">5</label>
+
+                    <input type="radio" id="p8_6" name="p8" value="6">
+                    <label for="p8_6">6</label>
+
+                </div>
+
+
+                <div class="pitanje"> 
+                    <p> 9. Razmazili su me.</p>
+
+                    <input type="radio" id="p9_1" name="p9" value="1" required> 
+                    <label for="p9_1">1</label>
+
+                    <input type="radio" id="p9_2" name="p9" value="2">
+                    <label for="p9_2">2</label>
+
+                    <input type="radio" id="p9_3" name="p9" value="3">
+                    <label for="p9_3">3</label>
+
+                    <input type="radio" id="p9_4" name="p9" value="4">
+                    <label for="p9_4">4</label>
+
+                    <input type="radio" id="p9_5" name="p9" value="5">
+                    <label for="p9_5">5</label>
+
+                    <input type="radio" id="p9_6" name="p9" value="6">
+                    <label for="p9_6">6</label>
+
+                </div>
+
+
+
+                <div class="pitanje"> 
+                    <p> 10. Ignorirali su moja loša ponašanja.</p>
+
+                    <input type="radio" id="p10_1" name="p10" value="1" required> 
+                    <label for="p10_1">1</label>
+
+                    <input type="radio" id="p10_2" name="p10" value="2">
+                    <label for="p10_2">2</label>
+
+                    <input type="radio" id="p10_3" name="p10" value="3">
+                    <label for="p10_3">3</label>
+
+                    <input type="radio" id="p10_4" name="p10" value="4">
+                    <label for="p10_4">4</label>
+
+                    <input type="radio" id="p10_5" name="p10" value="5">
+                    <label for="p10_5">5</label>
+
+                    <input type="radio" id="p10_6" name="p10" value="6">
+                    <label for="p10_6">6</label>
+
+                </div>
+
+                <div class="pitanje"> 
+                    <p> 11. Kada sam pitao/la zašto nešto moram učiniti, rekli bi mi da je to zato jer su oni tako rekli, jer su oni moji roditelji ili zato što oni tako žele.</p>
+
+                    <input type="radio" id="p11_1" name="p11" value="1" required> 
+                    <label for="p11_1">1</label>
+
+                    <input type="radio" id="p11_2" name="p11" value="2">
+                    <label for="p11_2">2</label>
+
+                    <input type="radio" id="p11_3" name="p11" value="3">
+                    <label for="p11_3">3</label>
+
+                    <input type="radio" id="p11_4" name="p11" value="4">
+                    <label for="p11_4">4</label>
+
+                    <input type="radio" id="p11_5" name="p11" value="5">
+                    <label for="p11_5">5</label>
+
+                    <input type="radio" id="p11_6" name="p11" value="6">
+                    <label for="p11_6">6</label>
+
+                </div>
+
+                <div class="pitanje"> 
+                    <p> 12. Kažnjavali su me oduzimanjem privilegija (npr. TV, igrice, posjećivanje prijatelja)</p>
+
+                    <input type="radio" id="p12_1" name="p12" value="1" required> 
+                    <label for="p12_1">1</label>
+
+                    <input type="radio" id="p12_2" name="p12" value="2">
+                    <label for="p12_2">2</label>
+
+                    <input type="radio" id="p12_3" name="p12" value="3">
+                    <label for="p12_3">3</label>
+
+                    <input type="radio" id="p12_4" name="p12" value="4">
+                    <label for="p12_4">4</label>
+
+                    <input type="radio" id="p12_5" name="p12" value="5">
+                    <label for="p12_5">5</label>
+
+                    <input type="radio" id="p12_6" name="p12" value="6">
+                    <label for="p12_6">6</label>
+
+                </div>
+
+                <div class="pitanje"> 
+                    <p> 13. Vikali su na mene kada nisu odobravali moja ponašanja.</p>
+
+                    <input type="radio" id="p13_1" name="p13" value="1" required> 
+                    <label for="p13_1">1</label>
+
+                    <input type="radio" id="p13_2" name="p13" value="2">
+                    <label for="p13_2">2</label>
+
+                    <input type="radio" id="p13_3" name="p13" value="3">
+                    <label for="p13_3">3</label>
+
+                    <input type="radio" id="p13_4" name="p13" value="4">
+                    <label for="p13_4">4</label>
+
+                    <input type="radio" id="p13_5" name="p13" value="5">
+                    <label for="p13_5">5</label>
+
+                    <input type="radio" id="p13_6" name="p13" value="6">
+                    <label for="p13_6">6</label>
+
+                </div>
+
+                 <div class="pitanje"> 
+                    <p> 14. Kažnjavali su me uskraćujući mi emocionalnalnu prisnost (npr. poljupce i zagrljaje).</p>
+
+                    <input type="radio" id="p14_1" name="p14" value="1" required> 
+                    <label for="p14_1">1</label>
+
+                    <input type="radio" id="p14_2" name="p14" value="2">
+                    <label for="p14_2">2</label>
+
+                    <input type="radio" id="p14_3" name="p14" value="3">
+                    <label for="p14_3">3</label>
+
+                    <input type="radio" id="p14_4" name="p14" value="4">
+                    <label for="p14_4">4</label>
+
+                    <input type="radio" id="p14_5" name="p14" value="5">
+                    <label for="p14_5">5</label>
+
+                    <input type="radio" id="p14_6" name="p14" value="6">
+                    <label for="p14_6">6</label>
+
+                </div>
+
+
+                <br>
+                <hr>
+
+                <button type="submit">Izračunajte svoj rezultat</button>
+
+            </form>
+
+            <br>
+
+            <div id="rezultat"></div>
+
+        </main>
+
+        <script src="script.js"></script>
+        <br>
+        <p style="text-align: center;"><i>Razvojna psihologija </i></p>
+    </body>
+
+</html>
